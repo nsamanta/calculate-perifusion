@@ -1,0 +1,14 @@
+# R workspace
+.RData
+.Rhistory
+.Rproj.user/
+
+# Data files
+perifusion_input_files/
+perifusion_output_files/
+
+# Generated SQL
+*.sql
+
+# macOS
+.DS_Store

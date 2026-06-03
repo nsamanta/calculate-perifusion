@@ -7,6 +7,9 @@
 perifusion_input_files/
 perifusion_output_files/
 
+#sample xlsx file
+*.xlsx
+
 # Generated SQL
 *.sql
 
